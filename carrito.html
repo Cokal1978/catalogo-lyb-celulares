@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>🛒 Carrito | L&B Celulares</title>
+  <link rel="stylesheet" href="estilo/estilos.css" />
+  <style>
+    body {
+  margin: 80px; /* quitamos el margin-top */
+  font-family: "Poppins", Arial, Helvetica, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(135deg, #007bff, #00c6ff);
+  color: white;
+}
+header {
+  height:80px;
+  text-align: center;
+  padding: 100px 15px;
+  background: rgba(0,0,0,0.2);
+  position: fixed; /* lo fijamos arriba */
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+    header, footer {
+      text-align: center;
+      padding: 10px;
+      background: rgba(0,0,0,0.2);
+    }
+    h2 {
+      margin: 20px;
+    }
+    main {
+  flex: 1;
+  padding: 20px 20px 20px; /* dejamos espacio arriba (altura del header) */
+}
+    table {
+      width: 90%;
+      margin: 0 auto;
+      border-collapse: collapse;
+      background: white;
+      color: #333;
+    }
+    th, td {
+      padding: 10px;
+      border: 1px solid #ddd;
+    }
+    button {
+      background: #007bff;
+      color: white;
+      border: none;
+      padding: 8px 12px;
+      cursor: pointer;
+      border-radius: 3px;
+    }
+    button:hover {
+      background: #0056b3;
+    }
+    footer {
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🛒 Mi Carrito</h1>
+    <nav>
+      <a href="index.html" style="color:white;">Inicio</a> |
+      <a href="catalogo.html" style="color:white;">Catálogo</a>
+    </nav>
+  </header>
+
+  <main>
+    <table class="carrito">
+  <thead>
+    <tr>
+      <th>Producto</th>
+      <th>Precio</th>
+      <th>Cantidad</th>
+      <th>Subtotal</th>
+      <th>Eliminar</th>
+    </tr>
+  </thead>
+  <tbody id="tabla-carrito">
+    <tr>
+      <td data-label="Producto">iPhone 13</td>
+      <td data-label="Precio">$1000</td>
+      <td data-label="Cantidad">2</td>
+      <td data-label="Subtotal">$2000</td>
+      <td data-label="Eliminar"><button>❌</button></td>
+    </tr>
+  </tbody>
+</table>
+
+    <h2>Total: <span id="total-carrito">0</span></h2>
+
+    <button onclick="vaciarCarrito()">Vaciar Carrito</button>
+   
+  </main>
+<!-- ... tu tabla o lista de carrito aquí -->
+
+<div style="text-align: center; margin-top: 20px;">
+  <h3>Finalizar compra</h3>
+  <input type="text" id="nombre" placeholder="Nombre y Apellido" style="padding: 5px; width: 220px; margin: 5px;"><br>
+  <input type="text" id="telefono" placeholder="Tu número de teléfono" style="padding: 5px; width: 220px; margin: 5px;"><br>
+  <button onclick="finalizarCompra()" style="padding: 10px 20px; margin-top: 10px;">Enviar pedido</button>
+</div>
+
+  <footer>
+    <p>Diseño Cokal1978 |© 2025 L&B Celulares - Todos los derechos reservados</p>
+    <p>Dirección: Gdor. Crespo 556 - Esperanza | Tel: 342-4637104</p>
+  </footer>
+
+  <script src="scripts/carrito.js"></script>
+</body>
+</html>
