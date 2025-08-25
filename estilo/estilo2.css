@@ -1,0 +1,111 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #007bff;
+    color: white;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    padding: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+.buscador input {
+    width: 300px; /* Ajusta a tu preferencia: 300px, 400px, etc */
+    padding: 10px;
+    font-size: 16px;
+}
+
+.buscador button {
+    padding: 10px 15px;
+    font-size: 16px;
+}
+
+.categorias {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px;
+    background-color: #f1f1f1;
+}
+
+.categorias button {
+    padding: 10px;
+}
+
+.catalogo {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr); /* 6 columnas */
+    gap: 15px;
+    padding: 20px;
+}
+
+.producto {
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    text-align: center;
+    padding: 10px;
+}
+
+.producto img {
+    width: 100%;
+    height: auto;
+}
+
+.producto button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px;
+    margin-top: 5px;
+    cursor: pointer;
+    border-radius: 3px;
+}
+
+.producto button:hover {
+    background-color: #0056b3;
+}
+.imagen-container {
+    position: relative;
+}
+
+.imagen-container img {
+    width: 100%;
+    display: block;
+}
+
+.imagen-secundaria {
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.imagen-container:hover .imagen-secundaria {
+    opacity: 1;
+}
+
+.imagen-container:hover .imagen-principal {
+    opacity: 0;
+}
